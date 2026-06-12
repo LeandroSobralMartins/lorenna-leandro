@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Leandro ❤️ Lorenna</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  
+<audio id="musica" loop>
+  <source src="musica/musica.mp3" type="audio/mpeg">
+</audio>
+<section class="hero">
+
+<div class="overlay">
+
+<h1>Leandro ❤️ Lorenna</h1>
+
+<p>
+Uma história escrita desde
+25 de Abril de 2021
+</p>
+
+<button class="botao"
+onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">
+
+Entrar em Nossa História ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<section class="secao" id="historia">
+
+<h2 class="titulo">
+⏳ Nosso Tempo Juntos
+</h2>
+
+<div class="card">
+
+<div id="contador">
+Carregando...
+</div>
+
+</div>
+
+</section>
+
+<section class="secao">
+
+<h2 class="titulo">
+💌 Para Lorenna
+</h2>
+
+<div class="card">
+
+<p>
+
+Meu amor, Lorenna,
+
+Desde o dia 25 de abril de 2021 minha vida mudou.
+
+Você trouxe felicidade para dias comuns, força para momentos difíceis e transformou cada capítulo da minha história em algo muito mais bonito.
+
+Ao seu lado aprendi que o amor está nos detalhes, nos sorrisos espontâneos, nos abraços demorados e na certeza de ter alguém especial caminhando junto comigo.
+
+Cada foto nossa guarda uma lembrança.
+Cada lembrança guarda um sentimento.
+E cada sentimento reforça a certeza de que você é uma das melhores coisas que já aconteceram na minha vida.
+
+Obrigado por todos os momentos que compartilhamos e por todos aqueles que ainda vamos viver.
+
+Se eu pudesse escolher novamente entre todas as pessoas do mundo, escolheria você outra vez.
+
+E outra vez.
+
+E quantas vezes fossem necessárias.
+
+Eu te amo infinitamente.
+
+❤️
+
+Leandro
+
+</p>
+
+</div>
+
+</section>
+
+<section class="secao">
+
+<h2 class="titulo">
+📸 Nossos Momentos
+</h2>
+
+<div class="galeria">
+
+<img src="fotos/foto1.jpg">
+<img src="fotos/foto2.jpg">
+<img src="fotos/foto3.jpg">
+<img src="fotos/foto4.jpg">
+<img src="fotos/foto5.jpg">
+<img src="fotos/foto6.jpg">
+<img src="fotos/foto7.jpg">
+<img src="fotos/foto8.jpg">
+<img src="fotos/foto9.jpg">
+<img src="fotos/foto10.jpg">
+
+</div>
+
+</section>
+
+<section class="secao">
+
+<div style="text-align:center">
+
+<button class="botao"
+onclick="surpresa()">
+
+Abrir Meu Coração ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+❤️ Leandro & Lorenna ❤️
+
+<br><br>
+
+Para sempre nós.
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+
+function surpresa(){
+
+  const musica =
+  document.getElementById("musica");
+
+  musica.play();
+
+  alert(
+`Lorenna ❤️
+
+Obrigado por dividir a vida comigo.
+
+Você é minha pessoa favorita.
+
+Eu te amo.`
+  );
+
+}
+
+setInterval(()=>{
+
+const c =
+document.createElement("div");
+
+c.innerHTML="❤️";
+
+c.className="coracao";
+
+c.style.left=
+Math.random()*100+"vw";
+
+c.style.animationDuration=
+(Math.random()*4+4)+"s";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+c.remove();
+},8000);
+
+},500);
+
+</script>
+
+</body>
+</html>
